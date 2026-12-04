@@ -1,9 +1,10 @@
 {
-  "updated": "2026-10",
+  "updated": "2026-12",
   "tiers": [
     {
       "name": "Baron of Nerdocracy",
       "supporters": [
+        "Archy SL",
         "Dirty Oar Dice"
       ]
     }
