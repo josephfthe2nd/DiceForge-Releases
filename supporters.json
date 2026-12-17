@@ -2,9 +2,16 @@
   "updated": "2026-12",
   "tiers": [
     {
+      "name": "Lord of Nerdocracy",
+      "supporters": [
+        "maciejpol Kujawa"
+      ]
+    },
+    {
       "name": "Baron of Nerdocracy",
       "supporters": [
         "Archy SL",
+        "Chaotic Goob",
         "Dirty Oar Dice",
         "exmoro"
       ]
